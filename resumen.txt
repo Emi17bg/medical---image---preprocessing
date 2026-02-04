@@ -1,0 +1,8 @@
+PNRS solo se puede usar si existe una imagen de referencia, ya que dice que tan parecidas son
+
+Entropia baja puede haber perdida de detalle, entropia alta puede incluir ruido. Con CLAHE debe subir de forma razonable 
+Si es alta hay una buena distibucion de valores, pero si es muy alto se satura 
+SE COMPARAN ENTRE VALORES DE LA MISMA IMAGEN, un leve aumento puede ser bueno pero con un aumento grande se sospecha ruido 
+
+Para que el CLAHE sea bueno debe subir un poco la entropia y el desvio pero si el PNRS baja mucho no sirve porque se aleja de la original
+
